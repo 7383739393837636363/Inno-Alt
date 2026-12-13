@@ -1,0 +1,168 @@
+# index.js
+Goat.newVersionDetected=আপনি %1 ভার্সন ব্যবহার করছেন, লেটেস্ট ভার্সন হলো %2। আরও ভালোভাবে বট ব্যবহার করার জন্য কনসোল/সিএমডি কমান্ডে %3 লিখে আপডেট করুন
+Goat.autoRestart1=বটটি %1 এর মধ্যে অটো রিস্টার্ট হবে
+Goat.autoRestart2=বটটি ক্রন জবের মাধ্যমে অটো রিস্টার্ট হবে: %1
+Goat.googleApiTokenExpired=Google API রিফ্রেশ টোকেন মেয়াদ উত্তীর্ণ হয়েছে অথবা বাতিল করা হয়েছে, অনুগ্রহ করে নতুন টোকেন নিন: https://developers.google.com/oauthplayground/ থেকে
+
+# bot/login/login.js
+login.currentlyLogged=লগইন প্রক্রিয়া চলছে
+login.notFoundDirAccount=ফাইলটি খুঁজে পাওয়া যাচ্ছে না %1
+login.loginToken=অ্যাক্সেস টোকেন দিয়ে লগইন
+login.loginCookieString=কুকি স্ট্রিং দিয়ে লগইন
+login.loginCookieNetscape=কুকি নেটস্কেপ দিয়ে লগইন
+login.loginCookieArray=কুকি অ্যারে দিয়ে লগইন
+login.loginPassword=ইমেল এবং পাসওয়ার্ড দিয়ে লগইন...
+login.accountError=অনুগ্রহ করে %1 ফর্ম্যাটে সম্পূর্ণ পারমিশন টোকেন বা স্ট্রিং ফর্ম্যাটে কুকি %2 বা অ্যারে ফর্ম্যাটে কুকি দিন:\n[\n  { name: %3, value: %4 },\n  { name: %5, value: %6 }\n]\n অথবা\n[\n  { key: %3, value: %4 },\n  { key: %5, value: %6 }\n]\n ফাইলটির মধ্যে %7
+login.cannotFindAccount=ফেসবুক অ্যাকাউন্ট খুঁজে পাওয়া যাচ্ছে না, নিচের অপশনগুলির মধ্যে একটি বেছে নিন (সংখ্যা টাইপ করুন বা উপরে ও নিচে প্রেস করে বেছে নিয়ে এন্টার প্রেস করুন):
+login.chooseAccount=ইমেল এবং পাসওয়ার্ড দিয়ে লগইন করুন
+login.chooseToken=সম্পূর্ণ পারমিশন টোকেন দিয়ে লগইন করুন
+login.chooseCookieString=কুকি স্ট্রিং দিয়ে লগইন করুন
+login.chooseCookieArray=কুকি অ্যারে দিয়ে লগইন করুন
+login.loginWith=আপনি %1 করতে বেছে নিয়েছেন
+login.inputEmail=> অনুগ্রহ করে আপনার ফেসবুক অ্যাকাউন্টের ইমেল (আইডি) বা ফোন নম্বর লিখুন:
+login.inputPassword=> অনুগ্রহ করে আপনার পাসওয়ার্ড লিখুন:
+login.input2FA=> অনুগ্রহ করে 2FA কোড লিখুন (যদি 2FA চালু না থাকে তবে খালি রাখুন):
+login.inputToken=> অনুগ্রহ করে আপনার সম্পূর্ণ পারমিশন টোকেন লিখুন (শুরু হবে EAAAA দিয়ে):
+login.inputCookieString=> অনুগ্রহ করে আপনার কুকি স্ট্রিং লিখুন:
+login.inputCookieArray=> অনুগ্রহ করে আপনার কুকি অ্যারে লিখুন:
+login.refreshCookie=কুকি রিফ্রেশ করা হচ্ছে...
+login.refreshCookieError=কুকি রিফ্রেশ করার সময় একটি ত্রুটি হয়েছে
+login.refreshCookieSuccess=কুকি সফলভাবে রিফ্রেশ করা হয়েছে, নতুন কুকি ব্যবহার করতে বটটি রিস্টার্ট করুন
+login.refreshCookieWarning=আপনি অটো রিফ্রেশ কুকি মোড চালু করেছেন, কিন্তু config.json ফাইলটিতে ইমেল এবং পাসওয়ার্ড কনফিগার করেননি
+login.tokenError=টোকেনটি অবৈধ বা মেয়াদ উত্তীর্ণ হয়েছে। অনুগ্রহ করে %1 ফর্ম্যাটে সম্পূর্ণ পারমিশন টোকেনটি %2 ফাইলটিতে লিখুন
+login.cookieError=কুকিটি অবৈধ বা মেয়াদ উত্তীর্ণ হয়েছে।
+login.loginPasswordError=config.json ফাইলে ইমেল ও পাসওয়ার্ড দিয়ে লগইন করার সময় ত্রুটি হয়েছে
+login.loginSuccess=সফল লগইন
+login.loginError=লগইন করার সময় একটি ত্রুটি হয়েছে
+login.openDashboardSuccess=বট ম্যানেজমেন্ট পেজ সফলভাবে খোলা হয়েছে
+login.runBot=বট সফলভাবে চালু
+login.callBackError=কলব্যাক ত্রুটি
+login.openDashboardError=বট ম্যানেজমেন্ট পেজ খোলার সময় একটি ত্রুটি হয়েছে
+login.changeGbanData=ডেটা পরিবর্তন করা হয়েছে, বর্তমানে বট চালু করা অসম্ভব
+login.errorNoti=বার্তা পুনরুদ্ধার করার সময় একটি ত্রুটি হয়েছে
+login.refreshFbstateSuccess=%1 ফাইলটি সফলভাবে রিফ্রেশ করা হয়েছে
+login.refreshFbstateError=%1 ফাইলটি রিফ্রেশ করার সময় একটি ত্রুটি হয়েছে
+login.youAreBanned=আপনাকে Goat-Bot প্রোজেক্ট থেকে নিষিদ্ধ করা হয়েছে
+login.checkGbanError=GBAN চেক করার সময় একটি ত্রুটি হয়েছে, সোর্স কোড লেটেস্ট ভার্সনে আপডেট করার চেষ্টা করুন (cmd খুলে টাইপ করুন: node update)
+login.gbanMessage=আপনাকে Goat-Bot প্রোজেক্ট থেকে %1 তারিখে এই কারণে নিষিদ্ধ করা হয়েছে: %2\n» সময়: %3
+login.gbanMessageToDate=আপনাকে Goat-Bot প্রোজেক্ট থেকে %1 তারিখে এই কারণে নিষিদ্ধ করা হয়েছে: %2\n» সময়: %3\n» তারিখ পর্যন্ত: %4
+login.gbanAdminMessage=ব্যবহারকারী %1 কে Goat-Bot প্রোজেক্ট থেকে %2 তারিখে এই কারণে নিষিদ্ধ করা হয়েছে: %3
+login.openServerUptimeSuccess=🚀 আপটাইম সার্ভার খোলা হয়েছে: %1
+login.openServerUptimeError=একটি ত্রুটি হয়েছে, আপটাইম সার্ভার খোলা যাচ্ছে না
+login.restartListenMessage=ListenMQTT রিস্টার্ট প্রতি %1 এ সক্রিয় করা হয়েছে
+login.stopRestartListenMessage=ListenMQTT রিস্টার্ট নিষ্ক্রিয় করা হয়েছে
+login.restartListenMessageError=ListenMQTT রিস্টার্ট করার সময় একটি ত্রুটি হয়েছে
+login.restartListenMessage2=ListenMQTT সফলভাবে রিস্টার্ট করা হয়েছে
+login.refreshCookieAfter=%1 এর পরে কুকি রিফ্রেশ করা হচ্ছে
+login.listenMqttClose=ListenMQTT বন্ধ করা হয়েছে
+login.listenMqttCloseByUser=ব্যবহারকারী দ্বারা ListenMQTT বন্ধ করা হয়েছে
+login.retryCheckLiveCookie=কুকি চেক করার জন্য পুনরায় চেষ্টা করা হচ্ছে... %1
+login.startBotSuccess=বট সফলভাবে শুরু হয়েছে, ব্যবহারকারীদের কাছ থেকে মেসেজ আসা শুরু হবে
+login.notLoggedIn=বটটি ফেসবুকে লগইন করা নেই। account.txt-এর কুকি চেক করুন।
+login.userBanned=আপনি এই বট ব্যবহার থেকে নিষিদ্ধ।
+
+version.tooOldVersion=আপনি Goat-Bot এর একটি অনেক পুরোনো ভার্সন ব্যবহার করছেন, অনুগ্রহ করে cmd/console/terminal/shell এ এই কমান্ডটি টাইপ করে লেটেস্ট ভার্সনে আপডেট করুন: %1
+
+# bot/custom.js
+custom.refreshedFb_dtsg=fb_dtsg এবং jazoest সফলভাবে রিফ্রেশ করা হয়েছে
+custom.refreshedFb_dtsgError=fb_dtsg এবং jazoest রিফ্রেশ করার সময় একটি ত্রুটি হয়েছে
+
+# bot/login/loadData.js
+loadData.loadThreadDataSuccess=%1 গ্রুপের ডেটা সফলভাবে লোড করা হয়েছে!
+loadData.loadUserDataSuccess=%1 ব্যবহারকারীর ডেটা সফলভাবে লোড করা হয়েছে!
+loadData.refreshingThreadData=গ্রুপগুলির তথ্য আপডেট করা হচ্ছে...
+loadData.refreshThreadDataSuccess=%1 গ্রুপের তথ্য আপডেট করা হয়েছে!
+loadData.refreshThreadDataError=গ্রুপগুলির তথ্য আপডেট করার সময় কিছু ভুল হয়েছে!
+
+# bot/login/loadScripts.js
+loadScripts.loadScriptsError=%1 ফাইলগুলি লোড করার সময় একটি ত্রুটি হয়েছে:
+loadScripts.loadScriptsNotMatchOrigin=%1 ফাইলগুলি গিটহাব প্রোজেক্টের আসল ফাইলগুলির সাথে মিলছে না, নিশ্চিত করুন যে এই কমান্ড ফাইলগুলি নির্ভরযোগ্য:
+loadScripts.NOT_FOUND=আসল সোর্স কোডে খুঁজে পাওয়া যায়নি:
+loadScripts.NOT_MATCH=আসল সোর্স কোডের সাথে মিলছে না:
+
+# bot/login/socketIO.js
+socketIO.connected=socket.io সার্ভারের সাথে সংযুক্ত
+socketIO.error=socket.io সার্ভারে সংযোগ করার সময় একটি ত্রুটি হয়েছে
+
+# bot/handler/handlerCheckData.js
+handlerCheckData.cantCreateThread=আইডি '%1' সহ গ্রুপগুলিকে ডেটাবেসে লেখা যাবে না!
+handlerCheckData.cantCreateUser=আইডি '%1' সহ ব্যবহারকারীদের ডেটাবেসে লেখা যাবে না!
+
+# bot/handler/handlerEvents.js
+handlerEvents.userBanned=╭───────────────╮\n🚫 নিষিদ্ধ\n╰───────────────╯\nআপনাকে বট ব্যবহার করা থেকে নিষিদ্ধ করা হয়েছে\n» কারণ: %1\n» সময়: %2\n» ব্যবহারকারী আইডি: %3
+handlerEvents.threadBanned=╭───────────────╮\n🚫 গ্রুপ নিষিদ্ধ\n╰───────────────╯\nএই গ্রুপটিকে বট ব্যবহার করা থেকে নিষিদ্ধ করা হয়েছে\n» কারণ: %1\n» সময়: %2\n» থ্রেড আইডি: %3
+handlerEvents.onlyAdminBox=╭───────────────╮\n🔒 শুধু অ্যাডমিন\n╰───────────────╯\nএই গ্রুপে বর্তমানে শুধুমাত্র গ্রুপ অ্যাডমিনিস্ট্রেটররাই বট ব্যবহার করতে পারবে।
+handlerEvents.onlyAdminBot=╭───────────────╮\n❌ বট অ্যাডমিন\n╰───────────────╯\nবর্তমানে শুধুমাত্র বটের অ্যাডমিনরাই বট ব্যবহার করতে পারবে।
+handlerEvents.onlyDeveloperGlobal=╭───────────────╮\n⚙️ ডেভেলপার\n╰───────────────╯\nবর্তমানে শুধুমাত্র বটের ডেভেলপার এবং উপরের স্তরের ব্যবহারকারীরাই বট ব্যবহার করতে পারবে।
+handlerEvents.onlyVipUserGlobal=╭───────────────╮\n💎 ভিআইপি\n╰───────────────╯\nবর্তমানে শুধুমাত্র ভিআইপি ব্যবহারকারী এবং উপরের স্তরের ব্যবহারকারীরাই বট ব্যবহার করতে পারবে।
+handlerEvents.commandNotFound=*ੈ✩‧₊˚ 𝐈𝐧𝐯𝐚𝐥𝐢𝐝 𝐂𝐨𝐦𝐦𝐚𝐧𝐝 *ੈ✩‧₊˚\n\n❌ "%1" কমান্ডটি বিদ্যমান নেই।\n💡 সব কমান্ড দেখতে %2help টাইপ করুন।
+handlerEvents.commandNotFound2=*ੈ✩‧₊˚ 𝐈𝐧𝐯𝐚𝐥𝐢𝐝 𝐂𝐨𝐦𝐦𝐚𝐧𝐝 *ੈ✩‧₊˚\n\n❌ আপনি যে কমান্ডটি ব্যবহার করছেন তা বিদ্যমান নেই।\n💡 সব কমান্ড দেখতে %1help টাইপ করুন।
+
+# NEW KEY ADDED FOR SUGGESTION
+handlerEvents.commandNotFoundSuggestion=*ੈ✩‧₊˚ 𝐈𝐧𝐯𝐚𝐥𝐢𝐝 𝐂𝐨𝐦𝐦𝐚𝐧𝐝 *ੈ✩‧₊˚\n\n🧐 আপনি যে কমান্ডটি ব্যবহার করছেন তা বিদ্যমান নেই।\n✨ আপনি কি বোঝাতে চেয়েছিলেন: ❝ %2%1 ❞ ?
+# END NEW KEY
+
+handlerEvents.commandSyntaxError=*ੈ✩‧₊˚ 𝐈𝐧𝐯𝐚𝐥𝐢𝐝 𝐂𝐨𝐦𝐦𝐚𝐧𝐝 *ੈ✩‧₊˚\n\n⚠️ আপনি যে কমান্ডটি ব্যবহার করছেন তার সিনট্যাক্স ভুল।\n💡 এই কমান্ডটি কীভাবে ব্যবহার করতে হয় তার বিস্তারিত দেখতে %1help %2 টাইপ করুন।
+handlerEvents.onlyAdmin=❌ | শুধুমাত্র গ্রুপ অ্যাডমিনিস্ট্রেটররাই " %1 " কমান্ডটি ব্যবহার করতে পারবে
+handlerEvents.onlyAdminToUseOnReply=❌ | শুধুমাত্র গ্রুপ অ্যাডমিনিস্ট্রেটররাই " %1 " কমান্ডের রিপ্লাই ফাংশন ব্যবহার করতে পারবে
+handlerEvents.onlyAdminToUseOnReaction=❌ | শুধুমাত্র গ্রুপ অ্যাডমিনিস্ট্রেটররাই " %1 " কমান্ডের রিঅ্যাকশন ফাংশন ব্যবহার করতে পারবে
+handlerEvents.onlyAdminBot2=❌ | শুধুমাত্র বটের অ্যাডমিনরাই " %1 " কমান্ডটি ব্যবহার করতে পারবে
+handlerEvents.onlyAdminBot2ToUseOnReply=❌ | শুধুমাত্র বটের অ্যাডমিনরাই " %1 " কমান্ডের রিপ্লাই ফাংশন ব্যবহার করতে পারবে
+handlerEvents.onlyAdminBot2ToUseOnReaction=❌ | শুধুমাত্র বটের অ্যাডমিনরাই " %1 " কমান্ডের রিঅ্যাকশন ফাংশন ব্যবহার করতে পারবে
+handlerEvents.onlyDeveloper=❌ | শুধুমাত্র বটের ডেভেলপাররাই " %1 " কমান্ডটি ব্যবহার করতে পারবে
+handlerEvents.onlyDeveloperToUseOnReply=❌ | শুধুমাত্র বটের ডেভেলপাররাই " %1 " কমান্ডের রিপ্লাই ফাংশন ব্যবহার করতে পারবে
+handlerEvents.onlyDeveloperToUseOnReaction=❌ | শুধুমাত্র বটের ডেভেলপাররাই " %1 " কমান্ডের রিঅ্যাকশন ফাংশন ব্যবহার করতে পারবে
+handlerEvents.onlyVipUser=❌ | শুধুমাত্র ভিআইপি ব্যবহারকারীরা " %1 " কমান্ডটি ব্যবহার করতে পারবে
+handlerEvents.onlyVipUserToUseOnReply=❌ | শুধুমাত্র ভিআইপি ব্যবহারকারীরা " %1 " কমান্ডের রিপ্লাই ফাংশন ব্যবহার করতে পারবে
+handlerEvents.onlyVipUserToUseOnReaction=❌ | শুধুমাত্র ভিআইপি ব্যবহারকারীরা " %1 " কমান্ডের রিঅ্যাকশন ফাংশন ব্যবহার করতে পারবে
+handlerEvents.waitingForCommand=╭───────────────╮\n⏱ ᴄᴏᴏʟᴅᴏᴡɴ ᴀᴄᴛɪᴠᴇ\n╰───────────────╯\nএই কমান্ডটি ব্যবহার করতে আপনাকে অপেক্ষা করতে হবে।\nঅনুগ্রহ করে %1s পরে আবার আসুন!
+handlerEvents.errorOccurred=❌ [ %1 ]\n" %2 " কমান্ডে একটি ত্রুটি হয়েছে\n\n%3
+handlerEvents.errorOccurred2=❌ [ %1 ]\n" %2 " কমান্ডে onChat এ একটি ত্রুটি হয়েছে\n\n%3
+handlerEvents.errorOccurred3=❌ [ %1 ]\n" %2 " কমান্ডে onReply এক্সিকিউট করার সময় একটি ত্রুটি হয়েছে\n\n%3
+handlerEvents.errorOccurred4=❌ [ %1 ]\n" %2 " কমান্ডে onReaction এক্সিকিউট করার সময় একটি ত্রুটি হয়েছে\n\n%3
+handlerEvents.errorOccurred5=❌ [ %1 ]\n" %2 " কমান্ডে onEvent এক্সিকিউট করার সময় একটি ত্রুটি হয়েছে\n\n%3
+handlerEvents.errorOccurred6=❌ [ %1 ]\n" %2 " কমান্ডে onEvent এক্সিকিউট করার সময় একটি ত্রুটি হয়েছে\n\n%3
+handlerEvents.errorOccurred7=❌ [ %1 ]\n" %2 " কমান্ডে onAnyEvent এক্সিকিউট করার সময় একটি ত্রুটি হয়েছে\n\n%3
+handlerEvents.cannotFindCommandName=❌ এই রিপ্লাই এক্সিকিউট করার জন্য কমান্ডের নাম খুঁজে পাওয়া যাচ্ছে না!
+handlerEvents.cannotFindCommand=❌ এই রিপ্লাই এক্সিকিউট করার জন্য " %1 " কমান্ডটি খুঁজে পাওয়া যাচ্ছে না!
+
+# bot/autoUptime.js
+autoUptime.autoUptimeTurnedOn=অটো-আপটাইম মোড চালু করা হয়েছে
+
+# database/controller/index.js
+indexController.connectingMongoDB=MONGODB ডেটাবেসের সাথে সংযোগ করা হচ্ছে
+indexController.connectMongoDBSuccess=Mongodb ডেটাবেসের সাথে সফলভাবে সংযোগ করা হয়েছে!
+indexController.connectMongoDBError=Mongodb ডেটাবেসে সংযোগ করার সময় একটি ত্রুটি হয়েছে:
+indexController.connectingMySQL=SQLITE ডেটাবেসের সাথে সংযোগ করা হচ্ছে
+indexController.connectMySQLSuccess=SQLITE ডেটাবেসের সাথে সফলভাবে সংযোগ করা হয়েছে!
+indexController.connectMySQLError=SQLITE ডেটাবেসে সংযোগ করার সময় একটি ত্রুটি হয়েছে:
+
+# updater.js
+updater.updateTooFast=ত্রুটি ছাড়াই আপডেট করার জন্য লেটেস্ট কমিটের পরে কমপক্ষে ৫ মিনিট অপেক্ষা করুন, %1 মিনিট %2 সেকেন্ড বাকি আছে
+updater.latestVersion=আপনি লেটেস্ট ভার্সন ব্যবহার করছেন
+updater.cantFindVersion=আপনি একটি অনির্দিষ্ট ভার্সন (%1) ব্যবহার করছেন, অনুগ্রহ করে আপনার package.json ফাইলটি আবার পরীক্ষা করুন
+updater.newVersions=আপডেট করার জন্য %1 টি নতুন ভার্সন রয়েছে, আপডেট শুরু হচ্ছে...
+updater.updateSuccess=সফলভাবে আপডেট করা হয়েছে%1
+updater.configChanged=%1 পরিবর্তন করা হয়েছে, অনুগ্রহ করে আপনার config.json ফাইলটি আবার পরীক্ষা করুন
+updater.installingPackages=বটের জন্য নির্ভরতা (dependencies) ইনস্টল করা হচ্ছে...
+updater.installSuccess=নির্ভরতা সফলভাবে ইনস্টল করা হয়েছে, নতুন ভার্সন ব্যবহার করতে বটটি রিস্টার্ট করুন
+updater.backupSuccess=পরিবর্তিত ফাইলগুলি সফলভাবে ব্যাকআপ করা হয়েছে, %1 ফোল্ডারে দেখুন
+updater.restartToApply=. নতুন ভার্সন প্রয়োগ করতে বটটি রিস্টার্ট করুন
+updater.skipFile=%1 ফাইলটির একটি নতুন ভার্সন রয়েছে, কিন্তু আপনি এই ফাইলটিতে %2 কমেন্ট লিখে আপডেটের সময় এটিকে এড়িয়ে গেছেন
+
+# dashboard/routes/verifyfbid.js
+verifyfbid.sendCode=আপনার ভেরিফিকেশন কোড হল:\n%1\nভেরিফিকেশন কোডটি %2 মিনিটের জন্য বৈধ
+
+# utils.js
+utils.errorOccurred=❌ একটি ত্রুটি হয়েছে:\n\n%1
+
+# for command
+command.restartedBot=বট রিস্টার্ট করা হয়েছে
+
+# dashboard/app.js
+app.googleApiRefreshTokenExpired=Google API রিফ্রেশ টোকেন মেয়াদ উত্তীর্ণ হয়েছে অথবা বাতিল করা হয়েছে, অনুগ্রহ করে নতুন টোকেন নিন: https://developers.google.com/oauthplayground/ থেকে
+app.tooManyRequests=গত মিনিটে খুব বেশি অনুরোধ করা হয়েছে। অনুগ্রহ করে পরে আবার চেষ্টা করুন।
+app.notPermissionChangeFbstate=fbstate পরিবর্তন করার অনুমতি আপনার নেই!
+app.notFoundFbstate=অনুগ্রহ করে fbstate দিন!
+app.changedFbstateSuccess=fbstate সফলভাবে পরিবর্তন করা হয়েছে!
+app.serverError=সার্ভারে একটি ত্রুটি হয়েছে, অনুগ্রহ করে পরে আবার চেষ্টা করুন!

@@ -1,0 +1,6 @@
+language = "nodejs"
+run = "node scripts/install-ytdlp.js; npm start"
+
+[[ports]]
+localPort = 8080
+externalPort = 80

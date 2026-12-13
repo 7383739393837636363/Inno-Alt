@@ -1,0 +1,102 @@
+<%~ includeFile("partials/header.eta", {
+	user: user
+}) %>
+<%~ includeFile("partials/message.eta") %>
+<%~ includeFile("partials/title.eta", {
+	icon: "fas fa-home",
+	title: "Home"
+}); %>
+
+<h1 class="text-center mt-3">Welcome to Aliya Official V4!</h1>
+
+<ul class="text-center d-block list-unstyled">
+	<li> <i class="fas fa-user-shield"></i> Moderation</li>
+	<li> <i class="fas fa-terminal"></i> Custom commands</li>
+</ul>
+
+<div class="text-center mb-3">
+<% if (global.botID) { %>
+	<button class="btn btn-phoenix-primary btn-block rounded-5" id="addme">
+		Add the bot to your group chat
+	</button>
+<% } else { %>
+	<button class="btn btn-phoenix-danger btn-block rounded-5">
+		The bot is currently offline
+	</button>
+<% } %>
+</div>
+
+<hr>
+
+<!-- go to /dashboard -->
+<section id="about" class="py-5" onclick="window.location.href='/dashboard'" style="cursor: pointer;">
+	<div class="container">
+		<div class="row">
+			<div class="col-lg-8 mx-auto">
+				<h2 class="text-center mb-4">Easy to use</h2>
+				<p class="text-center">Customize welcome messages, goodbye messages for members who leave, and much
+					more from the cleanest, most intuitive dashboard.</p>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section id="rent-api" class="bg-light py-5" onclick="window.location.href='/dashboard'" style="cursor: pointer;">
+	<div class="container">
+		<div class="row">
+			<div class="col-lg-8 mx-auto">
+				<h2 class="text-center mb-4">Greet new members when they join a group chat</h2>
+				<p class="text-center">Use welcome messages to tell newcomers about your group rules or upcoming
+					events. You can design your own welcome card or keep it simple.</p>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section id="contact" class="py-5" onclick="window.location.href='/dashboard'" style="cursor: pointer;">
+	<div class="container">
+		<div class="row">
+			<div class="col-lg-8 mx-auto">
+				<h2 class="text-center mb-4">Create your own custom commands easily</h2>
+				<p class="text-center">Aliya gives you full control to build commands that fit your group.</p>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section id="thanks" class="bg-light py-5" onclick="window.location.href='/dashboard'" style="cursor: pointer;">
+	<div class="container">
+		<div class="row">
+			<div class="col-lg-8 mx-auto">
+				<h2 class="text-center mb-4">Levels and EXP in your group chats</h2>
+				<p class="text-center">Use the built-in system to recognise and reward your most active members.</p>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section id="contact" class="py-5" onclick="window.location.href='/dashboard'" style="cursor: pointer;">
+	<div class="container">
+		<div class="row">
+			<div class="col-lg-8 mx-auto">
+				<h2 class="text-center mb-4">Users</h2>
+				<p class="text-center">The bot is currently in <b><%=global.db.allThreadData.length%> group
+					chats</b> and is used by <b><%=global.db.allUserData.length%> users</b>.</p>
+			</div>
+		</div>
+	</div>
+</section>
+
+
+<script type="text/javascript">
+  (function() {
+    const btn = $('#addme');
+		if (btn.length > 0) {
+			btn.on("click", () => {
+				window.open("https://www.facebook.com/" + "<%= global.botID %>", "_blank");
+			});
+		}
+  })();
+</script>
+
+<%~ includeFile('partials/footer.eta') %>

@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: bot1-aliya
+    runtime: node
+    # free plan: supervisor self-ping (ALIYA_SELF_PING below) keeps it awake;
+    # for guaranteed 24/7 without spin-down delays use plan: starter
+    plan: free
+    nodeVersion: "26.13.1"
+    buildCommand: npm install --no-audit --no-fund && node scripts/install-ytdlp.js
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: ACCOUNT_TXT
+        sync: false
+      - key: GMAIL_EMAIL
+        sync: false
+      - key: GMAIL_CLIENT_ID
+        sync: false
+      - key: GMAIL_CLIENT_SECRET
+        sync: false
+      - key: GMAIL_REFRESH_TOKEN
+        sync: false
+      - key: ALIYA_SELF_PING
+        value: "1"
+      - key: NODE_ENV
+        value: "production"
+      - key: API_BASE_URL
+        value: "https://0x-mr-king-api-server-i73g.vercel.app"

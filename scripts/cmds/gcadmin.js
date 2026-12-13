@@ -1,0 +1,86 @@
+const { adminIDs: getAdminIDs, ownerID: getOwnerID } = require("../../func/bot-uids");
+module.exports = {
+  config: {
+    name: "gcadmin",
+    version: "1.1",
+    author: "Saan And Mahuya Adhikari",
+    role: 1,
+    shortDescription: {
+      en: "Make or remove someone as admin"
+    },
+    longDescription: {
+      en: "Only the owner, bot admin or group admin can make or remove someone as admin."
+    },
+    category: "Group",
+    guide: {
+      en: "{p}admin add [mention/reply/uid] or {p}admin remove [mention/reply/uid]"
+    }
+  },
+
+  onStart: async function ({ api, event, args }) {
+    // All privileged UIDs come from config.json
+    const ownerUIDs = getAdminIDs();
+
+    const senderID = event.senderID;
+    const threadID = event.threadID;
+
+    // Get Thread Info
+    let threadInfo;
+    try {
+      threadInfo = await api.getThreadInfo(threadID);
+    } catch (e) {
+      return api.sendMessage({ body: "❌ Could not fetch thread info." }, threadID);
+    }
+
+    // Check admin roles
+    const isGroupAdmin = threadInfo.adminIDs.some(a => a.id == senderID);
+    const isBotAdmin = threadInfo.adminIDs.some(a => a.id == api.getCurrentUserID());
+    const isOwner = ownerUIDs.includes(senderID);
+
+    // Permission check
+    if (!isOwner && !isGroupAdmin && !isBotAdmin) {
+      return api.sendMessage({ body: "❌ You do not have permission to use this command." }, threadID);
+    }
+
+    // Command validation
+    const action = args[0];
+    if (!["add", "remove"].includes(action)) {
+      return api.sendMessage({ body: "❌ Invalid command.\nUse: /admin add @tag or /admin remove @tag" }, threadID);
+    }
+
+    // Identify target user
+    let uid = null;
+
+    if (event.messageReply) {
+      uid = event.messageReply.senderID;
+    } 
+    else if (Object.keys(event.mentions).length > 0) {
+      uid = Object.keys(event.mentions)[0];
+    }
+    else if (args[1]) {
+      uid = args[1];
+    }
+
+    if (!uid) {
+      return api.sendMessage({ body: "❌ Please reply/mention or provide a UID." }, threadID);
+    }
+
+    // Apply admin status
+    try {
+      const makeAdmin = action === "add";
+
+      await api.changeAdminStatus(threadID, uid, makeAdmin);
+
+      api.sendMessage(
+        makeAdmin ? 
+        "🙂" : 
+        "🙂",
+        threadID
+      );
+
+    } catch (err) {
+      api.sendMessage({ body: "❌ Failed. Make sure the bot is an admin in this group." }, threadID);
+      console.error(err);
+    }
+  }
+};

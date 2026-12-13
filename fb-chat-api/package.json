@@ -1,0 +1,6 @@
+{
+  "name": "fb-chat-api",
+  "version": "5.2.14",
+  "description": "Aliya Official FB chat API (stable engine, SakuraBot_V2 compatible)",
+  "main": "index.js"
+}

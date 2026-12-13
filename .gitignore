@@ -1,0 +1,17 @@
+# Everything is tracked - private repo, upload all files
+# Dependencies are installed by npm on deploy; never commit them
+node_modules/
+account.backup.txt
+
+# Runtime cache written by commands
+scripts/cmds/cache/
+
+# yt-dlp helper downloaded by scripts/install-ytdlp.js at build time
+bin/
+
+# Runtime login guard (rewritten by bot/login/login.js at runtime)
+database/data/login-guard.json
+
+# Local secrets supplied by the owner (never pushed)
+config.json
+account.txt
