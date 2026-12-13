@@ -1,0 +1,201 @@
+{
+  "facebookAccount": {
+    "email": "",
+    "password": "",
+    "2FASecret": "",
+    "i_user": "",
+    "proxy": null,
+    "userAgent": "Mozilla/5.0 (Linux; Android 12; M2102J20SG) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/101.0.0.0 Mobile Safari/537.36",
+    "intervalGetNewCookie": 0,
+    "notes": "time the system automatically retrieves new cookies from email/password"
+  },
+  "antiInbox": false,
+  "language": "en",
+  "notesLanguage": "change to your language with an ISO 639-1 code, for example en or bn; missing language files or keys fall back to English",
+  "adminOnly": {
+    "enable": false,
+    "ignoreCommand": []
+  },
+  "developerOnly": {
+    "enable": false,
+    "ignoreCommand": []
+  },
+  "vipOnly": {
+    "enable": false,
+    "ignoreCommand": []
+  },
+  "adminBot": [
+    "100075454605535"
+  ],
+  "developer": [
+    "100075454605535"
+  ],
+  "vipuser": [
+    "100075454605535"
+  ],
+  "author": "Saan And Mahuya Adhikari",
+  "reactBy": {
+    "delete": [
+      "🗑️",
+      "❌",
+      "😠",
+      "😡",
+      "😾"
+    ],
+    "kick": [
+      "👟",
+      "🦵"
+    ]
+  },
+  "reactUnsend": {
+    "enable": false,
+    "emojis": [
+      "😡",
+      "🤬"
+    ],
+    "onlyAdmin": true,
+    "notes": "when a bot admin reacts with one of these emojis, the reacted bot message is unsent"
+  },
+  "advancedGuard": {
+    "enable": true,
+    "antiflood": {
+      "enable": true,
+      "defaultLimit": 8,
+      "defaultWindowMs": 10000,
+      "notes": "per-group opt-in through the guard command; messages over the limit are removed"
+    },
+    "antilink": {
+      "enable": true,
+      "notes": "per-group opt-in through the guard command; common invite links are removed"
+    },
+    "protect": {
+      "enable": true,
+      "notes": "per-group opt-in through the protect command; restores group identity after non-admin changes"
+    },
+    "notes": "global kill switch for fork-derived group protection features"
+  },
+  "whiteListMode": {
+    "enable": false,
+    "whiteListIds": [],
+    "notes": "if you enable this feature, only the ids in the whiteListIds section can use the bot"
+  },
+  "nickNameBot": "Mahuya Nightfall",
+  "prefix": "/",
+  "typingIndicator": {
+    "enable": true,
+    "onReply": false,
+    "onReaction": false,
+    "onSend": true,
+    "notes": "typing shows only while any text/image/video/audio/file response is being sent and stops as soon as delivery finishes"
+  },
+  "commandSpamGuard": {
+    "enable": true,
+    "seconds": 5,
+    "notify": true,
+    "notes": "global per-user command throttle; blocks another command until seconds pass and shows a wait message"
+  },
+  "database": {
+    "type": "mongodb",
+    "uriMongodb": "mongodb+srv://saan:637376383@cluster0.kdcq3vl.mongodb.net/bot4?appName=Cluster0",
+    "fallbackToJson": true,
+    "notes": "MongoDB is the primary store. Set MONGODB_URI in the environment to override uriMongodb. If MongoDB is unreachable, the bot falls back to the built-in JSON database instead of stopping.",
+    "autoSyncWhenStart": false,
+    "autoSyncMinIntervalMs": 21600000,
+    "autoRefreshThreadInfoFirstTime": true
+  },
+  "timeZone": "Asia/Dhaka",
+  "credentials": {
+    "gmailAccount": {
+      "email": "maybesaim12@gmail.com",
+      "clientId": "100897454411-5r8hk9opvdijmogm98ksttg4asvfs3u6.apps.googleusercontent.com",
+      "clientSecret": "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",
+      "refreshToken": "1//04CwY3A993tGWCgYIARAAGAQSNwF-L9IrEMdVj25IWIOrpT0HX7Lo4YXx6ce0JP-C3GjKoyWSFb_-f_N3oHRL15ZwrsQ8TpBsjmI",
+      "apiKey": ""
+    },
+    "gRecaptcha": {
+      "siteKey": "6LdZTuIrAAAAAEJ9LXfW4a0V97vUPe31lp95DKvA",
+      "secretKey": "6LdZTuIrAAAAAEEK-qSFLsTkK_RJQnL4yTIhcJcL"
+    }
+  },
+  "dashBoard": {
+    "enable": true,
+    "expireVerifyCode": 300000,
+    "port": 3001
+  },
+  "serverUptime": {
+    "enable": false,
+    "port": 3001,
+    "socket": {
+      "enable": true,
+      "channelName": "uptime",
+      "verifyToken": "u1940319-ea7f101121162c69me": null
+  },
+  "autoUptime": {
+    "enable": false,
+    "timeInterval": 180,
+    "url": ""
+  },
+  "autoLoadScripts": {
+    "enable": false,
+    "ignoreCmds": "",
+    "ignoreEvents": ""
+  },
+  "autoRefreshFbstate": true,
+  "fbstateRefreshMs": 0,
+  "autoReloginWhenChangeAccount": false,
+  "autoRestartWhenListenMqttError": false,
+  "restartListenMqtt": {
+    "enable": false,
+    "timeRestart": 3600000,
+    "delayAfterStopListening": 2000,
+    "logNoti": true
+  },
+  "notiWhenListenMqttError": {
+    "gmail": {
+      "enable": false,
+      "emailGetNoti": ""
+    },
+    "telegram": {
+      "enable": false,
+      "botToken": "",
+      "chatId": ""
+    },
+    "discordHook": {
+      "enable": false,
+      "webhookUrl": ""
+    }
+  },
+  "hideNotiMessage": {
+    "commandNotFound": false,
+    "adminOnly": false,
+    "threadBanned": false,
+    "userBanned": false,
+    "needRoleToUseCmd": false,
+    "needRoleToUseCmdOnReply": false,
+    "needRoleToUseCmdOnReaction": false,
+    "developerOnly": false,
+    "vipOnly": false
+  },
+  "logEvents": {
+    "disableAll": false,
+    "message": true,
+    "message_reaction": true,
+    "message_unsend": true,
+    "message_reply": true,
+    "event": true,
+    "read_receipt": false,
+    "typ": false,
+    "presence": false
+  },
+  "optionsFca": {
+    "forceLogin": false,
+    "listenEvents": true,
+    "updatePresence": true,
+    "listenTyping": true,
+    "logLevel": "warn",
+    "selfListen": false,
+    "autoMarkDelivery": false,
+    "autoReconnect": false,
+    "emitReady": true
+  }
+}
