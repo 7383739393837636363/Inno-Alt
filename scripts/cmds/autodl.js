@@ -110,7 +110,7 @@ module.exports = {
 
       const infoCard =
         `╭──${platformName}──⬣\n` +
-        `│ 𝐌𝐚𝐝𝐞 𝐰𝐢𝐭𝐡 🤍 𝐛𝐲 --𝔐𝔯.𝔎𝔦𝔫𝔤\n` +
+        `│ 𝐌𝐚𝐝𝐞 𝐰𝐢𝐭𝐡 🤍 𝐛𝐲 --𝗦𝗮𝗮𝗻 𝗘𝘅𝗵𝗮𝘂𝘀𝘁𝗲𝗱\n` +
         `╰────────────────⬣`;
 
       await api.sendMessage(
