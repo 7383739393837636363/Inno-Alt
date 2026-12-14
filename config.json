@@ -33,7 +33,7 @@
   "vipuser": [
     "100075454605535"
   ],
-  "author": "Saan And Mahuya Adhikari",
+  "author": "Saan and Mahuya Adhikari",
   "reactBy": {
     "delete": [
       "🗑️",
@@ -90,15 +90,15 @@
   },
   "commandSpamGuard": {
     "enable": true,
-    "seconds": 5,
+    "seconds": 7,
     "notify": true,
     "notes": "global per-user command throttle; blocks another command until seconds pass and shows a wait message"
   },
   "database": {
     "type": "mongodb",
-    "uriMongodb": "mongodb+srv://saan:637376383@cluster0.kdcq3vl.mongodb.net/bot4?appName=Cluster0",
+    "uriMongodb": "mongodb+srv://saan:637376383@cluster0.kdcq3vl.mongodb.net/bot5?appName=Cluster0",
     "fallbackToJson": true,
-    "notes": "MongoDB is the primary store. Set MONGODB_URI in the environment to override uriMongodb. If MongoDB is unreachable, the bot falls back to the built-in JSON database instead of stopping.",
+    "notes": "sqlite is the primary store. uriMongodb is kept empty. If the native driver is unavailable, the bot falls back to the built-in JSON database instead of stopping.",
     "autoSyncWhenStart": false,
     "autoSyncMinIntervalMs": 21600000,
     "autoRefreshThreadInfoFirstTime": true
@@ -128,7 +128,11 @@
     "socket": {
       "enable": true,
       "channelName": "uptime",
-      "verifyToken": "u1940319-ea7f101121162c69me": null
+      "verifyToken": "u1940319-ea7f101121162c69af48f6ce"
+    }
+  },
+  "autoRestart": {
+    "time": null
   },
   "autoUptime": {
     "enable": false,
@@ -140,7 +144,7 @@
     "ignoreCmds": "",
     "ignoreEvents": ""
   },
-  "autoRefreshFbstate": true,
+  "autoRefreshFbstate": false,
   "fbstateRefreshMs": 0,
   "autoReloginWhenChangeAccount": false,
   "autoRestartWhenListenMqttError": false,
@@ -188,12 +192,13 @@
     "presence": false
   },
   "optionsFca": {
-    "forceLogin": false,
+    "forceLogin": true,
     "listenEvents": true,
     "updatePresence": true,
     "listenTyping": true,
-    "logLevel": "warn",
+    "logLevel": "error",
     "selfListen": false,
+    "selfListenEvent": true,
     "autoMarkDelivery": false,
     "autoReconnect": false,
     "emitReady": true
