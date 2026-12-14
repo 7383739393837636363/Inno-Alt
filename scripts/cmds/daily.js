@@ -175,8 +175,8 @@ function bump(userID, keys, providedUsersData) {
 	}).catch(err => console.error("[DAILY_TRACKER] save failed:", err && err.message ? err.message : err)); //[span_45](start_span)[span_45](end_span)
 }
 
-if (!global.__aliyaDailyTaskTracker) {
-	global.__aliyaDailyTaskTracker = true; //[span_46](start_span)[span_46](end_span)
+if (!global.__mahuyaDailyTaskTracker) {
+	global.__mahuyaDailyTaskTracker = true; //[span_46](start_span)[span_46](end_span)
 	global.dailyTaskTracker = function (userID, commandName, usersData) { //[span_47](start_span)[span_47](end_span)
 		try {
 			const name = String(commandName || "").toLowerCase(); //[span_48](start_span)[span_48](end_span)
