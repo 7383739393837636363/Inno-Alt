@@ -116,7 +116,7 @@ function bankCard(user, bank, wallet, userID) {
 		"🧾 " + bold("Active loan") + ": $" + bold(compact(bank.loan)) + (bank.loan ? " (+5% on repay)" : "") + "\n" +
 		line + "\n" +
 		"💡 " + bold("Help") + ": " + bold("bank help") + "\n" +
-		bold("Made with 🤍 by 0xMr_King x");
+		bold("Made with 🤍 by 𝙎𝘼𝘼𝙉 𝙀𝙓𝙃𝘼𝙐𝙎𝙏𝙀𝘿");
 }
 
 const BANK_HELP =

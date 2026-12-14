@@ -19,7 +19,7 @@ module.exports = {
         },
 
         onStart: async function ({ api, message, event }) {
-                const authorName = "Saan and Mahuya Adhikari"; 
+                const authorName = "Saan And Mahuya Adhikari"; 
                 if (this.config.author !== authorName) {
                         return api.sendMessage({ body: "You are not authorized to change the author name." }, event.threadID, event.messageID);
                 }

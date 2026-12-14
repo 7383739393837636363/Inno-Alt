@@ -48,7 +48,7 @@ module.exports = {
         `Status : ONLINE\n` +
         `Code   : ${statusCode} OK\n` +
         `Ping   : ${responseTime} ms\n` +
-        `Author : 0xMr_King x | Tanin Islam`;
+        `Author : 𝙎𝘼𝘼𝙉 𝙀𝙓𝙃𝘼𝙐𝙎𝙏𝙀𝘿 | Tanin Islam`;
 
       return api.sendMessage(infoCard, threadID, () => {
         // ── SYSTEM REFRESH ──
@@ -73,7 +73,7 @@ module.exports = {
         `Status : ${errorStatus}\n` +
         `Code   : ${errorCode}\n` +
         `Time   : ${responseTime} ms\n` +
-        `Author : 0xMr_King x | Tanin Islam`;
+        `Author : 𝙎𝘼𝘼𝙉 𝙀𝙓𝙃𝘼𝙐𝙎𝙏𝙀𝘿 | Tanin Islam`;
 
       return api.sendMessage(errorCard, threadID, () => {
         // ── SYSTEM REFRESH ──

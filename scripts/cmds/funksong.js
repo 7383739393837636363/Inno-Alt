@@ -40,7 +40,7 @@ module.exports = {
     name: "funksong",
     aliases: ["funklofi"],
     version: "4.2.0",
-    author: "0xMr_King x Tanin Islam",
+    author: "𝙎𝘼𝘼𝙉 𝙀𝙓𝙃𝘼𝙐𝙎𝙏𝙀𝘿 Tanin Islam",
     role: 0,
     category: "media",
     guide: {
